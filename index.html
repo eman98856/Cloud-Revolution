@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الموسوعة الشاملة للحوسبة السحابية</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #023e8a;
+            --secondary: #00b4d8;
+            --accent: #caf0f8;
+            --text: #333;
+            --white: #ffffff;
+            --shadow: 0 10px 20px rgba(0,0,0,0.08);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Cairo', sans-serif; }
+        body { background-color: #f8f9fa; color: var(--text); scroll-behavior: smooth; }
+
+        /* الهيدر المتطور */
+        header {
+            background: linear-gradient(rgba(2, 62, 138, 0.9), rgba(0, 180, 216, 0.8)), 
+                        url('https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 100px 20px;
+            text-align: center;
+            clip-path: polygon(0 0, 100% 0, 100% 85%, 0% 100%);
+        }
+
+        header h1 { font-size: 3rem; text-shadow: 2px 2px 4px rgba(0,0,0,0.3); }
+
+        .container { max-width: 1200px; margin: auto; padding: 20px; }
+
+        /* قسم المعلومات العامة */
+        .info-section {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: center;
+            margin: 60px 0;
+        }
+
+        .info-section img {
+            width: 100%;
+            border-radius: 20px;
+            box-shadow: var(--shadow);
+            transition: 0.4s;
+        }
+
+        .info-section img:hover { transform: scale(1.03); }
+
+        /* الشبكة التفاعلية */
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            margin: 40px 0;
+        }
+
+        .feature-card {
+            background: var(--white);
+            padding: 30px;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: var(--shadow);
+            border-bottom: 4px solid transparent;
+            transition: 0.3s;
+        }
+
+        .feature-card:hover {
+            border-color: var(--secondary);
+            transform: translateY(-10px);
+        }
+
+        .feature-card i { font-size: 40px; color: var(--primary); margin-bottom: 15px; }
+
+        /* قسم أنواع السحب */
+        .cloud-types {
+            background: var(--primary);
+            color: white;
+            padding: 60px 20px;
+            border-radius: 30px;
+            margin: 60px 0;
+        }
+
+        .types-flex {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .type-box {
+            background: rgba(255,255,255,0.1);
+            padding: 20px;
+            border-radius: 15px;
+            width: 30%;
+            min-width: 250px;
+            backdrop-filter: blur(5px);
+        }
+
+        /* الفوتر */
+        footer {
+            background: #1a1a1a;
+            color: white;
+            text-align: center;
+            padding: 50px 20px;
+            margin-top: 80px;
+        }
+
+        .signature {
+            font-size: 1.5rem;
+            color: var(--secondary);
+            margin-top: 15px;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        h2 { font-size: 2.2rem; color: var(--primary); margin-bottom: 20px; text-align: center; }
+
+        @media (max-width: 768px) {
+            .info-section { grid-template-columns: 1fr; }
+            header h1 { font-size: 2rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>ثورة الحوسبة السحابية</h1>
+        <p>الابتكار، السرعة، والأمان في فضاء رقمي واحد</p>
+    </header>
+
+    <div class="container">
+        
+        <section class="info-section">
+            <div>
+                <h2>مفهوم الحوسبة السحابية</h2>
+                <p>تُعرف الحوسبة السحابية بأنها تقديم خدمات الحوسبة عبر الإنترنت، بما في ذلك الخوادم، والتخزين، وقواعد البيانات، والشبكات، والبرمجيات. بدلاً من الحفاظ على الملفات على قرص صلب محلي أو جهاز تخزين خاص، تتيح لك الحوسبة السحابية إمكانية حفظها وتوفيرها عبر السحابة.</p>
+                <br>
+                <p>تعتمد الشركات الكبرى مثل (Amazon, Google, Microsoft) على هذه التقنية لتوفير بنية تحتية هائلة للمستخدمين حول العالم.</p>
+            </div>
+            <img src="images.jfif" alt="تكنولوجيا السحاب">
+        </section>
+
+        <hr style="opacity: 0.1; margin: 40px 0;">
+
+        <h2>لماذا نستخدم السحابة؟</h2>
+        <div class="features-grid">
+            <div class="feature-card">
+                <h3>توفير التكاليف</h3>
+                <p>إلغاء نفقات شراء الأجهزة والبرامج وإعداد وتشغيل مراكز البيانات المحلية.</p>
+            </div>
+            <div class="feature-card">
+                <h3>السرعة الهائلة</h3>
+                <p>يمكن توفير كميات هائلة من الموارد الحاسوبية في دقائق ومجرد نقرات بسيطة.</p>
+            </div>
+            <div class="feature-card">
+                <h3>القياس العالمي</h3>
+                <p>القدرة على التوسع مرونة، أي تقديم القدر المناسب من موارد تقنية المعلومات عند الحاجة.</p>
+            </div>
+            <div class="feature-card">
+                <h3>الأمن والأمان</h3>
+                <p>تقدم السحابة مجموعة واسعة من السياسات والتقنيات التي تعزز أمن بياناتك وتطبيقاتك.</p>
+            </div>
+        </div>
+
+        <section class="cloud-types">
+            <h2>نماذج نشر السحابة</h2>
+            <div class="types-flex">
+                <div class="type-box">
+                    <h3>السحابة العامة (Public)</h3>
+                    <p>تمتلكها وتديرها جهات خارجية، حيث تقدم مواردها عبر الإنترنت (مثل Microsoft Azure).</p>
+                </div>
+                <div class="type-box">
+                    <h3>السحابة الخاصة (Private)</h3>
+                    <p>تُستخدم حصرياً من قبل مؤسسة واحدة، وتوجد عادةً داخل مركز بيانات الشركة نفسه.</p>
+                </div>
+                <div class="type-box">
+                    <h3>السحابة الهجينة (Hybrid)</h3>
+                    <p>تجمع بين السحابة العامة والخاصة، مما يسمح بمشاركة البيانات والتطبيقات بينهما.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="info-section">
+            <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=80" alt="مستقبل البيانات">
+            <div>
+                <h2>مستقبل الحوسبة السحابية</h2>
+                <p>مع ظهور الذكاء الاصطناعي وإنترنت الأشياء (IoT)، أصبحت الحوسبة السحابية هي العمود الفقري للابتكار. فهي تتيح معالجة "البيانات الضخمة" وتحليلها بسرعة لا يمكن للأجهزة العادية القيام بها.</p>
+                <br>
+                <ul>
+                    <li>دعم العمل عن بُعد.</li>
+                    <li>تطوير تطبيقات الموبايل والويب.</li>
+                    <li>النسخ الاحتياطي واستعادة البيانات بعد الكوارث.</li>
+                </ul>
+            </div>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>تم تصميم هذا الموقع لأغراض تعليمية - 2026</p>
+        <div class="signature">عمل الطالبة: إيمان احمد عويضة ابومحفوظ</div>
+    </footer>
+
+</body>
+</html>
